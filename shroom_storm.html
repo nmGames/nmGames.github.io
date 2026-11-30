@@ -91,7 +91,7 @@
   <p class="sub">Shroom Storm — mobile game for Android</p>
   <ul class="meta">
     <li><strong>Effective date:</strong> November 16, 2026</li>
-    <li><strong>Last updated:</strong> November 16, 2026</li>
+    <li><strong>Last updated:</strong> November 30, 2026</li>
     <li><strong>Developer:</strong> Ice Dice Entertainment (Ice Dice Games)</li>
     <li><strong>Application ID:</strong> <code>com.IceDiceGames.ShroomStorm</code></li>
     <li><strong>Contact:</strong> <a href="mailto:nm.games.company@gmail.com">nm.games.company@gmail.com</a></li>
@@ -102,7 +102,7 @@
 
 <h2>1. Overview</h2>
 <p>Ice Dice Entertainment (“we”, “our”, “us”) develops and publishes the mobile game <strong>Shroom Storm</strong> (the “Game”). This Privacy Policy explains what information is collected when you play the Game, why it is collected, who it is shared with, and the choices available to you.</p>
-<p>The Game has no user accounts, no login, no chat, and no in-app purchases. We do not ask you for your name, email address, phone number, or postal address, and we do not sell your personal information.</p>
+<p>The Game has no user accounts, no login, and no chat. It offers one optional in-app purchase (“Remove Ads”), which is processed entirely by Google Play. We do not ask you for your name, email address, phone number, or postal address, we never see your payment details, and we do not sell your personal information.</p>
 <p>By playing the Game you agree to this Privacy Policy. If you do not agree, please do not use the Game.</p>
 
 <h2>2. Information collected</h2>
@@ -111,19 +111,20 @@
 <p>None is required to play. If you email us for support, we receive whatever you choose to put in that email (typically your email address and the contents of your message) and use it only to answer you.</p>
 
 <h3>2.2 Information stored only on your device</h3>
-<p>The Game saves your settings and progress locally on your device, using the operating system’s standard app-preferences storage and a save file in the app’s private storage. This includes in-game currency, unlocked upgrades and boosters, run progress, sound and vibration settings, and control preferences. This data never leaves your device, is not readable by us, and is removed when you uninstall the Game.</p>
+<p>The Game saves your settings and progress locally on your device, using the operating system’s standard app-preferences storage and a save file in the app’s private storage. This includes in-game currency, unlocked upgrades and boosters, run progress, tutorial progress, whether you own “Remove Ads”, sound and vibration settings, and control preferences. This data never leaves your device, is not readable by us, and is removed when you uninstall the Game.</p>
 
 <h3>2.3 Information collected automatically by third-party services</h3>
-<p>The Game includes third-party software development kits (SDKs) for advertising, which also perform their own analytics and diagnostics. These SDKs may collect the following from your device:</p>
+<p>The Game includes third-party software development kits (SDKs) for analytics, crash reporting, advertising, and in-app purchases. These SDKs may collect the following from your device:</p>
 <ul>
-  <li>Device and software information — device model, manufacturer, operating system and version, language, country/region, screen characteristics.</li>
-  <li>Advertising identifier — the resettable Google Advertising ID (AAID) used to select and measure ads.</li>
+  <li>Device and software information — device model, manufacturer, operating system and version, language, country/region, screen characteristics, and app version.</li>
+  <li>Identifiers — the resettable Google Advertising ID (AAID), used to select and measure ads, and random app-instance and installation identifiers created by Firebase, used to count users and group crash reports. These identifiers are not linked to your name or contact details.</li>
   <li>IP address — used by our partners for coarse (country-level) location, fraud prevention, and ad delivery. We do not store your IP address ourselves.</li>
-  <li>App usage and gameplay events — app opens, session length, ad offers shown and their outcome.</li>
-  <li>Crash and diagnostic data — stack traces, device state at the time of a crash, and app version, collected by the advertising SDKs and Google Play.</li>
+  <li>App usage and gameplay events — app opens, session length, screens viewed, tutorial progress, and gameplay events such as runs started and ended, survival time, level reached, cause of a lost run, upgrades chosen, in-game currency earned and spent, and game performance (for example frame rate).</li>
+  <li>Crash and diagnostic data — stack traces, device state, and the state of the current run at the time of a crash or error, collected by Firebase Crashlytics, the advertising SDKs, and Google Play.</li>
   <li>Ad interaction data — which ads were requested, shown, clicked, or rewarded.</li>
+  <li>Purchase data — if you buy “Remove Ads”, Google Play sends the Game a purchase confirmation (product, order identifier, and purchase status) so the purchase can be granted and restored after reinstalling. Payment is handled by Google Play; we never receive your card or billing details.</li>
 </ul>
-<p>We use this information in aggregate to understand how the Game is played, to fix crashes, to balance difficulty, and to support advertising. We do not attempt to identify you personally from it.</p>
+<p>We use this information in aggregate to understand how the Game is played, to fix crashes, to balance difficulty, to deliver purchases, and to support advertising. We do not attempt to identify you personally from it.</p>
 
 <h2>3. Third-party services we use</h2>
 <div class="scroll">
@@ -135,13 +136,31 @@
     <tr>
       <td>Unity LevelPlay mediation &amp; Unity Ads</td>
       <td>Unity Technologies (ironSource)</td>
-      <td>Banner and rewarded video advertising</td>
+      <td>Banner, interstitial, and rewarded video advertising</td>
       <td><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener">unity.com/legal/game-player-and-app-user-privacy-policy</a></td>
     </tr>
     <tr>
-      <td>Google Play services</td>
+      <td>Unity In-App Purchasing</td>
+      <td>Unity Technologies</td>
+      <td>Connecting the Game to Google Play Billing for the “Remove Ads” purchase</td>
+      <td><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener">unity.com/legal/game-player-and-app-user-privacy-policy</a></td>
+    </tr>
+    <tr>
+      <td>Firebase Analytics</td>
       <td>Google LLC</td>
-      <td>App distribution, updates, and the advertising identifier</td>
+      <td>Gameplay and usage statistics used to balance and improve the Game</td>
+      <td><a href="https://firebase.google.com/support/privacy" rel="noopener">firebase.google.com/support/privacy</a></td>
+    </tr>
+    <tr>
+      <td>Firebase Crashlytics</td>
+      <td>Google LLC</td>
+      <td>Crash and error reports used to find and fix bugs</td>
+      <td><a href="https://firebase.google.com/support/privacy" rel="noopener">firebase.google.com/support/privacy</a></td>
+    </tr>
+    <tr>
+      <td>Google Play services &amp; Google Play Billing</td>
+      <td>Google LLC</td>
+      <td>App distribution, updates, the advertising identifier, and payment for in-app purchases</td>
       <td><a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></td>
     </tr>
   </tbody>
@@ -150,19 +169,20 @@
 <p>Advertising in the Game is served through a mediation platform, which means additional advertising networks may be enabled in future versions. Where that happens, this policy will be updated to name them.</p>
 
 <h2>4. Advertising and your choices</h2>
-<p>The Game shows a banner advertisement at the bottom of the screen and an optional rewarded video that you may choose to watch for an in-game reward, such as reviving after a lost run. Rewarded video is never shown without your explicit action.</p>
+<p>The Game shows a banner advertisement at the top of the screen, occasional full-screen (interstitial) advertisements between runs, and optional rewarded videos that you may choose to watch for an in-game reward, such as reviving after a lost run. Rewarded video is never shown without your explicit action.</p>
 <p>Ads may be personalised using your advertising identifier. You can control this at any time:</p>
 <ul>
   <li><strong>Android:</strong> Settings → Google → Ads, where you can reset your advertising ID or delete it entirely. Deleting the advertising ID stops personalised advertising across apps; ads will still be shown, but they will be non-personalised.</li>
   <li>You may also opt out of interest-based advertising via <a href="https://www.youradchoices.com/" rel="noopener">youradchoices.com</a> or <a href="https://www.networkadvertising.org/choices/" rel="noopener">networkadvertising.org/choices</a>.</li>
 </ul>
-<p>Because the Game is free and supported by advertising, ads cannot be disabled entirely.</p>
+<p>The optional “Remove Ads” purchase permanently turns off the banner and interstitial advertisements on your Google account; optional rewarded videos remain available. Otherwise, because the Game is free and supported by advertising, ads cannot be disabled entirely.</p>
 
 <h2>5. Legal bases for processing (EEA/UK users)</h2>
 <p>If you are in the European Economic Area, the United Kingdom, or Switzerland, we process data on the following legal bases under the GDPR/UK GDPR:</p>
 <ul>
   <li><strong>Consent</strong> — for personalised advertising and for analytics, where consent is required. Where a consent request is presented to you, personalised advertising is served only if you agree, and you may withdraw consent at any time (see below).</li>
   <li><strong>Legitimate interests</strong> — for crash reporting, security, fraud prevention, and basic aggregated measurement needed to keep the Game working and improve it.</li>
+  <li><strong>Performance of a contract</strong> — for processing and restoring the “Remove Ads” purchase you made.</li>
 </ul>
 <p>You have the right to access, correct, delete, restrict, or object to the processing of your personal data, and the right to data portability and to lodge a complaint with your local supervisory authority. To exercise any of these rights, or to withdraw consent, email <a href="mailto:nm.games.company@gmail.com">nm.games.company@gmail.com</a> — please include your device model and approximate date of play so our partners can locate the relevant records. You can also stop all further collection at any time by uninstalling the Game.</p>
 
@@ -177,7 +197,7 @@
 <p>Our providers are global companies and may process data on servers outside your country, including in the United States. They rely on their own transfer mechanisms, such as the European Commission’s Standard Contractual Clauses, which are described in their privacy policies linked above.</p>
 
 <h2>9. Data retention</h2>
-<p>Settings and progress remain on your device until you clear the app’s data or uninstall the Game. Advertising, usage, and diagnostic data are retained by our providers according to their own retention schedules, described in their privacy policies linked above. We do not maintain our own copy of this data or any database of users.</p>
+<p>Settings and progress remain on your device until you clear the app’s data or uninstall the Game. Advertising, usage, and diagnostic data are retained by our providers according to their own retention schedules, described in their privacy policies linked above; for example, Firebase Crashlytics keeps crash reports for about 90 days. Purchase records are kept by Google Play as part of your Google account. We view aggregated statistics and crash reports through our providers’ dashboards, but we do not maintain our own copy of this data or any database of users.</p>
 
 <h2>10. Security</h2>
 <p>The Game transmits data to our providers over encrypted connections, and we rely on the security controls of Unity and Google for data held on their systems. No method of transmission or storage is completely secure, so we cannot guarantee absolute security.</p>
